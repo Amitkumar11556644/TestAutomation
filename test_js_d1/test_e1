@@ -1,0 +1,14 @@
+let name= "Amit";
+let experiance = 13;
+let currentrole = "QA Automation";
+
+const learningjs = true;
+
+console.log("name:", name)
+console.log("experiance:", experiance)
+console.log("currentrole:", currentrole)
+console.log("learningjs:", learning js)
+
+
+
+
